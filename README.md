@@ -108,6 +108,8 @@ A list of Back November, Black Friday & Cyber Monday promotions and discounts fo
 
 #### 💸 [saas.blackfriday](https://saas.blackfriday/) for discounts on marketing, sales, development, SEO, and CRM software that you won't find anywhere else.
 
+#### 💸 (30% OFF) [Taskade](https://www.taskade.com/pricing) - AI workspace and app builder. Taskade Genesis turns one prompt into a hosted CRM, client portal, or booking app. Taskade EVE runs agents, projects, and automations in one place. 30% off the first year on yearly plans for new subscribers. Code: **`CYBER`**. Valid till **Dec 31, 2026**.
+
 #### 💰 (40% OFF) [DockView](https://noteifyapp.com/dockview/) - DockView: Enhance your Mac experience with live window previews in the Dock for easy application management. [GET 40% OFF](https://sites.fastspring.com/noteifyapp/product/buydockview?option=show_contents&coupon=MACPLUSBLACKFRIDAY2024)
 
 #### 💰 (40% OFF) [ActiveDock](https://noteifyapp.com/activedock/) - ActiveDock 2: Customizable Dock for Mac. [GET 40% OFF](https://sites.fastspring.com/noteifyapp/product/activedock2?option=show_contents&coupon=MACPLUSBLACKFRIDAY2024)
